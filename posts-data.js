@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 18 posts with cover images & direct IG links
+// All 19 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-020",
+    number: "POST #020",
+    category: "fundamentals",
+    categoryName: "AI ECONOMICS",
+    title: "Every Prompt Is a Receipt",
+    description: "Every prompt sends the whole conversation back to the model. Here is where your tokens go, why output costs more, and how to keep the bill down.",
+    image: "assets/covers/cover-post-020.webp",
+    date: "Dec 27, 2026",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["AITokens", "LLM", "AIEconomics", "SlateCore", "PromptEngineering"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-019",
     number: "POST #019",
