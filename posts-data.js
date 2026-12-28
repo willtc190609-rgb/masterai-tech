@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 19 posts with cover images & direct IG links
+// All 20 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-021",
+    number: "POST #021",
+    category: "fundamentals",
+    categoryName: "CPU VS GPU",
+    title: "CPU vs GPU: Who Runs the Show?",
+    description: "Few powerful cores vs thousands of small ones. What actually separates a CPU from a GPU, and why AI moved to GPUs.",
+    image: "assets/covers/cover-post-021.webp",
+    date: "Dec 28, 2026",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["CPU", "GPU", "ComputerArchitecture", "AI", "Hardware"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-020",
     number: "POST #020",
