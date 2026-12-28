@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-021.webp",
     date: "Dec 28, 2026",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/DhgBzX1I5po/",
     tags: ["CPU", "GPU", "ComputerArchitecture", "AI", "Hardware"],
     accentColor: "#dc2626"
   },
