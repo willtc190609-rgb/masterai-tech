@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 20 posts with cover images & direct IG links
+// All 21 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-022",
+    number: "POST #022",
+    category: "fundamentals",
+    categoryName: "HAPPY NEW YEAR",
+    title: "Happy New Year from Slate Core",
+    description: "Still no sponsors. Still no hype. More breakdowns in 2027.",
+    image: "assets/covers/cover-post-022.webp",
+    date: "Jan 1, 2027",
+    slidesCount: 1,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["HappyNewYear", "2027", "SlateCore", "TechEducation", "AI"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-021",
     number: "POST #021",
