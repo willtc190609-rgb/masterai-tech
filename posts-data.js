@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-023.webp",
     date: "Jan 2, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/DhqgYZvo2IN/",
     tags: ["QuantumComputing", "Qubit", "ComputerScience", "Physics", "DeepTech"],
     accentColor: "#dc2626"
   },
