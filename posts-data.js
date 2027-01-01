@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 22 posts with cover images & direct IG links
+// All 23 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-024",
+    number: "POST #024",
+    category: "hardware",
+    categoryName: "AI INFRASTRUCTURE",
+    title: "The Cloud Is a Building",
+    description: "Inside the AI data center: GPU racks, 130 kW per rack, water cooling, and a grid connection that takes years.",
+    image: "assets/covers/cover-post-024.webp",
+    date: "Jan 2, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["DataCenter", "AIInfrastructure", "GPU", "Cooling", "PowerGrid"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-023",
     number: "POST #023",
