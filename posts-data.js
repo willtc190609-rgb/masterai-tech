@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 21 posts with cover images & direct IG links
+// All 22 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-023",
+    number: "POST #023",
+    category: "fundamentals",
+    categoryName: "QUANTUM COMPUTING",
+    title: "Quantum Computing: The Hype Is Loud, The Math Is Quieter",
+    description: "What a qubit actually is, why it is fragile, and the narrow set of problems a quantum computer can actually solve.",
+    image: "assets/covers/cover-post-023.webp",
+    date: "Jan 2, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["QuantumComputing", "Qubit", "ComputerScience", "Physics", "DeepTech"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-022",
     number: "POST #022",
