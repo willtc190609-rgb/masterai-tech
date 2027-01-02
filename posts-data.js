@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 23 posts with cover images & direct IG links
+// All 24 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-025",
+    number: "POST #025",
+    category: "hardware",
+    categoryName: "VRAM",
+    title: "Why AI Needs So Much VRAM",
+    description: "A 70B model in FP16 is 140 GB. Here is why memory size and bandwidth decide which models you can run at all.",
+    image: "assets/covers/cover-post-025.webp",
+    date: "Jan 3, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["VRAM", "GPU", "LocalAI", "LLM", "Quantization"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-024",
     number: "POST #024",
