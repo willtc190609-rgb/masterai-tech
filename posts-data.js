@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 24 posts with cover images & direct IG links
+// All 25 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-026",
+    number: "POST #026",
+    category: "tools",
+    categoryName: "AI AGENTS",
+    title: "An Agent Is a Loop, Not a Brain",
+    description: "What an AI agent actually is: a model with tools and a retry loop. And what it still cannot do.",
+    image: "assets/covers/cover-post-026.webp",
+    date: "Jan 3, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["AIAgents", "AgenticAI", "LLM", "Automation", "CodingAgent"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-025",
     number: "POST #025",
