@@ -2017,6 +2017,9 @@ Jakarta, Indonesia</p>
   var cfOnScreen = false;
   var dragX = 0, dragActive = false, dragAxis = null, dragId = null,
       dragStartPos = 0, dragLastX = 0, dragLastT = 0, dragVel = 0;
+  /* timestamp of the last completed drag, so the click that the browser
+     fires right after a swipe can be swallowed instead of opening a post */
+  var cfDragEndT = 0;
 
   cfStage.addEventListener('pointerdown', function (e) {
     if (e.button !== undefined && e.button !== 0) return;
@@ -2028,9 +2031,11 @@ Jakarta, Indonesia</p>
     dragLastT = performance.now();
     dragVel = 0;
     dragId = e.pointerId;
-    /* capture the pointer so the gesture keeps reporting even if it leaves
-       the stage, and so the browser does not start a text selection */
-    try { cfStage.setPointerCapture(e.pointerId); } catch (err) {}
+    /* The pointer is deliberately NOT captured here. setPointerCapture
+       retargets the following pointerup to the stage, so the browser then
+       dispatches the click on the stage instead of on the <a class="cf__hit">
+       laid over the front card — and the post link never navigates. Capture
+       is taken in pointermove, only once the gesture is known to be a drag. */
   });
 
   cfStage.addEventListener('pointermove', function (e) {
@@ -2039,6 +2044,10 @@ Jakarta, Indonesia</p>
     if (dragAxis === null && Math.abs(dx) > 4) {
       dragAxis = 'x';
       cfStage.classList.add('is-dragging');
+      /* now that it is a drag, take the pointer so the gesture keeps
+         reporting even if the cursor leaves the stage, and so the browser
+         does not start a text selection */
+      try { cfStage.setPointerCapture(e.pointerId); } catch (err) {}
     }
     if (dragAxis === 'x') {
       /* dragging left pulls the next card in, so the ring moves the other way */
@@ -2068,6 +2077,12 @@ Jakarta, Indonesia</p>
       /* hand the gesture's own speed to the spring so the release continues
          the motion instead of restarting from a standstill */
       cfVel = (-dragVel / cfM.stepPx) * 1000;
+      /* remember when the swipe finished: the click the browser synthesises
+         after it must not open the post */
+      cfDragEndT = performance.now();
+    }
+    if (dragId !== null) {
+      try { cfStage.releasePointerCapture(dragId); } catch (err) {}
     }
     dragAxis = null;
     dragId = null;
@@ -2077,6 +2092,15 @@ Jakarta, Indonesia</p>
   cfStage.addEventListener('pointercancel', endDrag);
   /* releasing outside the stage still has to finish the gesture */
   window.addEventListener('pointerup', endDrag);
+
+  /* a swipe that ends on the hit link still fires a click; swallow it so
+     only a real tap opens the post */
+  cfStage.addEventListener('click', function (e) {
+    if (performance.now() - cfDragEndT < 400) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }, true);
 
   /* wheel over the carousel steps it sideways instead of scrolling the
      page, but only when the gesture is clearly horizontal (trackpads) */
