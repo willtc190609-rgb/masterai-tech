@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-029.webp",
     date: "Jan 3, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/DhtHYItmIXk/",
     tags: ["Laptop", "Cooling", "ThermalPaste", "Hardware", "Maintenance"],
     accentColor: "#dc2626"
   },
