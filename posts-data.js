@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-025.webp",
     date: "Jan 3, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/Dhqm-piI28K/",
     tags: ["VRAM", "GPU", "LocalAI", "LLM", "Quantization"],
     accentColor: "#dc2626"
   },
