@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-028.webp",
     date: "Jan 3, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/DhtFkLXmNt-/",
     tags: ["ThermalThrottling", "Smartphone", "Hardware", "Gaming", "SoC"],
     accentColor: "#dc2626"
   },
