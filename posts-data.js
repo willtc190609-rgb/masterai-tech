@@ -28,7 +28,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-024.webp",
     date: "Jan 2, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/p/Dhqm-piI28K/",
+    igLink: "https://www.instagram.com/p/DhsCFoGo4Rk/",
     tags: ["DataCenter", "AIInfrastructure", "GPU", "Cooling", "PowerGrid"],
     accentColor: "#dc2626"
   },
