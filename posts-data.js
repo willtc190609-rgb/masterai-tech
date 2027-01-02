@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 27 posts with cover images & direct IG links
+// All 28 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-029",
+    number: "POST #029",
+    category: "hardware",
+    categoryName: "LAPTOP COOLING",
+    title: "Why Your Laptop Fan Is Loud",
+    description: "A loud fan is a symptom, not a fault. Dust, dried thermal paste, and blocked airflow are the real causes.",
+    image: "assets/covers/cover-post-029.webp",
+    date: "Jan 3, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["Laptop", "Cooling", "ThermalPaste", "Hardware", "Maintenance"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-028",
     number: "POST #028",
