@@ -14,7 +14,7 @@ const MASTERAI_POSTS = [
     image: "assets/covers/cover-post-027.webp",
     date: "Jan 3, 2027",
     slidesCount: 5,
-    igLink: "https://www.instagram.com/slatecore/",
+    igLink: "https://www.instagram.com/p/DhsrcXUo94L/",
     tags: ["AIDetection", "AI", "Writing", "Education", "LLM"],
     accentColor: "#dc2626"
   },
