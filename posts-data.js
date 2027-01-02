@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 26 posts with cover images & direct IG links
+// All 27 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-028",
+    number: "POST #028",
+    category: "hardware",
+    categoryName: "THERMAL THROTTLING",
+    title: "Why Your Phone Gets Hot",
+    description: "A phone has no fan. When it gets warm, it lowers the clock. Here is why the frame rate drops after ten minutes of gaming.",
+    image: "assets/covers/cover-post-028.webp",
+    date: "Jan 3, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["ThermalThrottling", "Smartphone", "Hardware", "Gaming", "SoC"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-027",
     number: "POST #027",
