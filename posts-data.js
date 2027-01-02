@@ -1,9 +1,23 @@
 // =============================================================================
 // SLATE CORE (SLTC) — INSTAGRAM FEED & DATA REGISTRY
-// All 25 posts with cover images & direct IG links
+// All 26 posts with cover images & direct IG links
 // =============================================================================
 
 const MASTERAI_POSTS = [
+  {
+    id: "post-027",
+    number: "POST #027",
+    category: "fundamentals",
+    categoryName: "AI DETECTION",
+    title: "AI Detection Tools Are Mostly Guesswork",
+    description: "A detector measures how normal your sentences look, not who wrote them. Here is why it flags real writing and misses edited AI.",
+    image: "assets/covers/cover-post-027.webp",
+    date: "Jan 3, 2027",
+    slidesCount: 5,
+    igLink: "https://www.instagram.com/slatecore/",
+    tags: ["AIDetection", "AI", "Writing", "Education", "LLM"],
+    accentColor: "#dc2626"
+  },
   {
     id: "post-026",
     number: "POST #026",
